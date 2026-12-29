@@ -1,0 +1,27 @@
+{
+  "name": "freekithub-skill",
+  "version": "0.1.0",
+  "description": "Agent skill and local stdio MCP server for FreeKitHub (privacy-first browser tools for PDF, images, and developer utilities).",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://freekithub.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/richardor/freekithub-skill.git"
+  },
+  "bin": {
+    "freekithub-mcp": "./mcp/server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "freekithub",
+    "agent-skill",
+    "mcp",
+    "pdf",
+    "image-compressor",
+    "privacy",
+    "local-first"
+  ]
+}
