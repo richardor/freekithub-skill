@@ -381,6 +381,15 @@ export const TOOL_CATALOG = [
     "guideSlug": null
   },
   {
+    "path": "pdf/workflow",
+    "category": "pdf",
+    "slug": "workflow",
+    "title": "Natural Language PDF Workflow",
+    "description": "Describe multi-step PDF tasks in plain language — merge, delete or extract pages, rotate, watermark, number, compress to target KB, or export to images — 100% locally in your browser.",
+    "privacy": "file-local",
+    "guideSlug": "natural-language-pdf-workflow"
+  },
+  {
     "path": "pdf/pdf-compressor",
     "category": "pdf",
     "slug": "pdf-compressor",
@@ -849,5 +858,12 @@ export const GUIDE_CATALOG = [
     "titleEn": "Batch Translate JSON i18n & SRT/VTT Subtitles Online (Free)",
     "descEn": "Translate JSON locale files and SRT/VTT subtitles in your browser while protecting placeholders, timestamps, and structure. Supports Chrome/Edge local Translator API and BYOK.",
     "titleZh": "在线批量翻译 JSON 国际化文件与 SRT/VTT 字幕（免费本地）"
+  },
+  {
+    "slug": "natural-language-pdf-workflow",
+    "toolPath": "pdf/workflow",
+    "titleEn": "Natural Language PDF Workflow Online (No Upload, Free)",
+    "descEn": "Run multi-step PDF tasks in one sentence: merge, delete or extract pages, rotate, watermark, number, compress to target KB, or export to PNG/JPEG locally in your browser.",
+    "titleZh": "用自然语言编排多步 PDF 处理工作流（纯本地免费不上传）"
   }
 ];

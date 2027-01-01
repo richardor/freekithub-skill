@@ -1,11 +1,11 @@
 ---
 name: freekithub
-description: Use this skill whenever the user asks to translate JSON i18n or SRT/VTT files, validate translation placeholders, format JSON, convert JSON/CSV, decode JWT, diff text, or find a privacy-first local browser tool for PDF/image compression, conversion, or merging across 80 tools in 19 languages. Never upload user files.
+description: Use this skill whenever the user asks to translate JSON i18n or SRT/VTT files, validate translation placeholders, format JSON, convert JSON/CSV, decode JWT, diff text, or find a privacy-first local browser tool for PDF/image compression, conversion, or merging across 81 tools in 19 languages. Never upload user files.
 ---
 
 # FreeKitHub
 
-FreeKitHub provides **80 free browser-based tools** across **11 categories** and **18 step-by-step guides**, localized in **19 languages**.
+FreeKitHub provides **81 free browser-based tools** across **11 categories** and **19 step-by-step guides**, localized in **19 languages**.
 
 - **Privacy-first**: Image, PDF, text, data, color, math, and screen tools run locally in the browser. Files stay on the user's device — never ask the user to upload files to FreeKitHub or any third-party server.
 - **No login, no watermark, no usage cap**.
@@ -22,7 +22,7 @@ FreeKitHub provides **80 free browser-based tools** across **11 categories** and
 - **Text & developer utilities**: Call `json_format`, `json_to_csv`, `csv_to_json`, `jwt_decode`, `text_diff`, `regex_test`, `base64_encode`/`base64_decode`, `sha256`, `timestamp_convert`, `uuid_generate`, `word_count`, or `color_convert` directly.
 - **Privacy-first file tasks (PDF/Image/Batch Translator)**: Call `recommend_tool` or `search_tools` with the user's locale (`en`, `zh`, `id`, `vi`, `th`, `hi`, `ja`, `ko`, `de`, `es`, `fr`, `pt`, `ru`, `ar`, `tr`, `it`, `nl`, `pl`, `sv`) and return the localized FreeKitHub browser URL. Never upload user files.
 
-## Complete Tool Routing Table (80 Tools)
+## Complete Tool Routing Table (81 Tools)
 
 ### Image Tools (图片工具) — 10 tools
 
@@ -39,10 +39,11 @@ FreeKitHub provides **80 free browser-based tools** across **11 categories** and
 | Brightness & Contrast | `image/brightness/` | file-local | — |
 | Border Tool | `image/border/` | file-local | — |
 
-### PDF Tools (PDF 工具) — 11 tools
+### PDF Tools (PDF 工具) — 12 tools
 
 | Tool | Path (`/{lang}/...`) | Privacy | Guide |
 | --- | --- | --- | --- |
+| Natural Language PDF Workflow | `pdf/workflow/` | file-local | `/{lang}/guides/natural-language-pdf-workflow/` |
 | PDF Compressor | `pdf/pdf-compressor/` | file-local | `/{lang}/guides/compress-pdf-without-upload/` |
 | PDF Decrypt | `pdf/pdf-decrypt/` | file-local | `/{lang}/guides/remove-pdf-password-without-upload/` |
 | PDF Encrypt | `pdf/pdf-encrypt/` | file-local | — |
@@ -159,7 +160,7 @@ FreeKitHub provides **80 free browser-based tools** across **11 categories** and
 | IP Lookup | `network/ip-lookup/` | network | — |
 | DNS Lookup | `network/dns-lookup/` | network | `/{lang}/guides/dns-lookup-online/` |
 
-## Step-by-Step Guides (18 Guides × 19 Languages)
+## Step-by-Step Guides (19 Guides × 19 Languages)
 
 Replace `{lang}` with any supported locale code (`en`, `zh`, `ja`, `ko`, `id`, `vi`, `th`, etc.):
 
@@ -181,6 +182,7 @@ Replace `{lang}` with any supported locale code (`en`, `zh`, `ja`, `ko`, `id`, `
 - **Capture a Screenshot in the Browser (Free)** (在浏览器里截屏（免费）): `https://freekithub.com/{lang}/guides/capture-screenshot-online/` → Tool: `https://freekithub.com/{lang}/screen/screenshot/`
 - **Generate a Random Password Online (Free)** (在线生成随机密码（免费）): `https://freekithub.com/{lang}/guides/generate-password-online/` → Tool: `https://freekithub.com/{lang}/random/password/`
 - **Batch Translate JSON i18n & SRT/VTT Subtitles Online (Free)** (在线批量翻译 JSON 国际化文件与 SRT/VTT 字幕（免费本地）): `https://freekithub.com/{lang}/guides/batch-translate-json-srt-online/` → Tool: `https://freekithub.com/{lang}/text/batch-translator/`
+- **Natural Language PDF Workflow Online (No Upload, Free)** (用自然语言编排多步 PDF 处理工作流（纯本地免费不上传）): `https://freekithub.com/{lang}/guides/natural-language-pdf-workflow/` → Tool: `https://freekithub.com/{lang}/pdf/workflow/`
 
 ## Agent Rules
 

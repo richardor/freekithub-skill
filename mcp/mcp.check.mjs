@@ -9,12 +9,13 @@ import { SUPPORTED_LANGS, TOOL_CATALOG, GUIDE_CATALOG } from './catalog.generate
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const SERVER_PATH = path.resolve(__dirname, './server.mjs');
 
-test('catalog covers 80 tools, 18 guides, and 19 languages including id', () => {
-  assert.equal(TOOL_CATALOG.length, 80);
-  assert.equal(GUIDE_CATALOG.length, 18);
+test('catalog covers 81 tools, 19 guides, and 19 languages including id', () => {
+  assert.equal(TOOL_CATALOG.length, 81);
+  assert.equal(GUIDE_CATALOG.length, 19);
   assert.equal(SUPPORTED_LANGS.length, 19);
   assert.ok(SUPPORTED_LANGS.includes('id'));
   assert.ok(TOOL_CATALOG.some((t) => t.path === 'text/batch-translator'));
+  assert.ok(TOOL_CATALOG.some((t) => t.path === 'pdf/workflow'));
 });
 
 test('MCP protocol: initialize, notifications/initialized, ping, tools/list, unknown method', async () => {
