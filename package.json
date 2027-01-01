@@ -1,7 +1,7 @@
 {
   "name": "freekithub-skill",
-  "version": "0.1.0",
-  "description": "Agent skill and local stdio MCP server for FreeKitHub (privacy-first browser tools for PDF, images, and developer utilities).",
+  "version": "1.0.0",
+  "description": "Agent skill and zero-dependency MCP server (22 local tools + 80-tool × 19-language privacy-first routing) for FreeKitHub.",
   "type": "module",
   "license": "MIT",
   "homepage": "https://freekithub.com/",
@@ -12,8 +12,12 @@
   "bin": {
     "freekithub-mcp": "./mcp/server.mjs"
   },
+  "scripts": {
+    "start": "node ./mcp/server.mjs",
+    "test": "node --test ./mcp/mcp.check.mjs"
+  },
   "engines": {
-    "node": ">=18"
+    "node": ">=20.0.0"
   },
   "keywords": [
     "freekithub",
@@ -21,6 +25,7 @@
     "mcp",
     "pdf",
     "image-compressor",
+    "batch-translator",
     "privacy",
     "local-first"
   ]

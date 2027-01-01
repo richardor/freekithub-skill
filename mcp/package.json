@@ -1,0 +1,28 @@
+{
+  "name": "freekithub-mcp",
+  "version": "1.0.0",
+  "description": "FreeKitHub MCP server: 22 zero-dependency local dev/text/translation tools + 80-tool × 19-language privacy-first browser routing.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "freekithub-mcp": "./server.mjs"
+  },
+  "files": [
+    "server.mjs",
+    "core.mjs",
+    "catalog.generated.mjs",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node ./server.mjs",
+    "test": "node --test ./mcp.check.mjs"
+  },
+  "homepage": "https://freekithub.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/richardor/freekithub-skill.git"
+  }
+}
