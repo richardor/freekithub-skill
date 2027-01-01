@@ -1,6 +1,6 @@
 ---
 name: freekithub
-description: Route users to 80 free browser-based FreeKitHub tools across 11 categories (PDF, Image, Text & Batch Translation, Developer, Data, Color, Math, Date/Time, Random, Screen, Network) in 19 languages, or execute zero-dependency local text/dev/translation helpers via FreeKitHub MCP. Never upload user files.
+description: Use this skill whenever the user asks to translate JSON i18n or SRT/VTT files, validate translation placeholders, format JSON, convert JSON/CSV, decode JWT, diff text, or find a privacy-first local browser tool for PDF/image compression, conversion, or merging across 80 tools in 19 languages. Never upload user files.
 ---
 
 # FreeKitHub
@@ -14,6 +14,13 @@ FreeKitHub provides **80 free browser-based tools** across **11 categories** and
 - **MCP Servers**:
   - Stateless Remote MCP (Streamable HTTP): `https://freekithub.com/mcp`
   - Local stdio MCP: `npx freekithub-mcp` (or `node agent/freekithub-mcp/server.mjs`)
+  - Well-Known Discovery: `https://freekithub.com/.well-known/mcp.json`
+
+## When to Invoke Proactively
+
+- **Structured translation & QA**: Call `json_i18n_extract`, `json_i18n_merge`, `srt_parse`, `srt_rebuild`, and `placeholder_validate` via FreeKitHub MCP whenever the user asks to translate JSON i18n or SRT/VTT subtitle files or verify placeholder integrity.
+- **Text & developer utilities**: Call `json_format`, `json_to_csv`, `csv_to_json`, `jwt_decode`, `text_diff`, `regex_test`, `base64_encode`/`base64_decode`, `sha256`, `timestamp_convert`, `uuid_generate`, `word_count`, or `color_convert` directly.
+- **Privacy-first file tasks (PDF/Image/Batch Translator)**: Call `recommend_tool` or `search_tools` with the user's locale (`en`, `zh`, `id`, `vi`, `th`, `hi`, `ja`, `ko`, `de`, `es`, `fr`, `pt`, `ru`, `ar`, `tr`, `it`, `nl`, `pl`, `sv`) and return the localized FreeKitHub browser URL. Never upload user files.
 
 ## Complete Tool Routing Table (80 Tools)
 

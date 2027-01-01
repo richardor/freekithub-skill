@@ -374,7 +374,7 @@ function validatePlaceholdersPair(source, target) {
 export const MCP_TOOLS = [
   {
     name: 'search_tools',
-    description: `Search all ${TOOL_CATALOG.length} FreeKitHub browser tools and ${GUIDE_CATALOG.length} guides across ${SUPPORTED_LANGS.length} languages by keyword or category.`,
+    description: `Use this tool whenever the user asks to find a free privacy-first local browser tool (PDF/image compression, conversion, merging, batch translation, QR, color, dev utilities) in any of ${SUPPORTED_LANGS.length} languages. Searches all ${TOOL_CATALOG.length} FreeKitHub tools and ${GUIDE_CATALOG.length} guides.`,
     inputSchema: {
       type: 'object',
       properties: {
@@ -387,7 +387,7 @@ export const MCP_TOOLS = [
   },
   {
     name: 'recommend_tool',
-    description: `Return the best localized FreeKitHub browser URL for a user task in any of the ${SUPPORTED_LANGS.length} supported languages. Always route file tasks to the browser — never upload user files.`,
+    description: `Use this tool whenever the user needs a localized browser URL for a file or privacy-sensitive task (PDF compression/merge/split, image compress/convert/HEIC, batch JSON/SRT translation) in any of ${SUPPORTED_LANGS.length} languages. Never upload user files.`,
     inputSchema: {
       type: 'object',
       properties: {
@@ -399,7 +399,7 @@ export const MCP_TOOLS = [
   },
   {
     name: 'json_format',
-    description: 'Validate and format (or minify with indent=0) a JSON string.',
+    description: 'Use this tool whenever the user asks to validate, pretty-print, format, or minify (indent=0) a JSON string.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -473,7 +473,7 @@ export const MCP_TOOLS = [
   },
   {
     name: 'jwt_decode',
-    description: 'Inspect a JWT header and payload without verifying the signature.',
+    description: 'Use this tool whenever the user asks to decode or inspect a JWT token header and payload (without verifying the signature).',
     inputSchema: {
       type: 'object',
       properties: { token: { type: 'string' } },
@@ -482,7 +482,7 @@ export const MCP_TOOLS = [
   },
   {
     name: 'text_diff',
-    description: 'Compare two multi-line texts and return line-by-line additions and removals.',
+    description: 'Use this tool whenever the user asks to diff or compare two texts, configs, or code snippets line by line.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -494,7 +494,7 @@ export const MCP_TOOLS = [
   },
   {
     name: 'regex_test',
-    description: 'Test a regular expression pattern against input text and list matches.',
+    description: 'Use this tool whenever the user asks to test or debug a regular expression pattern against sample text and list all matches.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -507,7 +507,7 @@ export const MCP_TOOLS = [
   },
   {
     name: 'json_to_csv',
-    description: 'Convert a JSON array of objects into RFC 4180 CSV.',
+    description: 'Use this tool whenever the user asks to convert a JSON array of objects into RFC 4180 CSV.',
     inputSchema: {
       type: 'object',
       properties: { text: { type: 'string', description: 'JSON array of objects' } },
@@ -516,7 +516,7 @@ export const MCP_TOOLS = [
   },
   {
     name: 'csv_to_json',
-    description: 'Convert RFC 4180 CSV with a header row into a JSON array of objects.',
+    description: 'Use this tool whenever the user asks to convert RFC 4180 CSV data with headers into a JSON array of objects.',
     inputSchema: {
       type: 'object',
       properties: { text: { type: 'string' } },
@@ -543,7 +543,7 @@ export const MCP_TOOLS = [
   },
   {
     name: 'json_i18n_extract',
-    description: 'Extract all leaf string entries from a nested JSON i18n file into flat { key, value } pairs for translation.',
+    description: 'Use this tool whenever the user asks to translate a nested JSON i18n/localization file: extracts all leaf strings into flat { key, value } pairs for safe batch translation.',
     inputSchema: {
       type: 'object',
       properties: { text: { type: 'string', description: 'Nested JSON i18n string' } },
@@ -552,7 +552,7 @@ export const MCP_TOOLS = [
   },
   {
     name: 'json_i18n_merge',
-    description: 'Merge translated flat key->value JSON back into the original nested JSON i18n structure losslessly.',
+    description: 'Use this tool after translating extracted i18n strings to merge flat key->value translations back into the original nested JSON structure losslessly.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -564,7 +564,7 @@ export const MCP_TOOLS = [
   },
   {
     name: 'srt_parse',
-    description: 'Parse SRT or WebVTT subtitles into structured cues (index, start, end, text) for safe translation.',
+    description: 'Use this tool whenever the user asks to translate SRT or WebVTT subtitle files: parses cues (index, start, end, text) so timestamps stay intact.',
     inputSchema: {
       type: 'object',
       properties: { text: { type: 'string' } },
@@ -573,7 +573,7 @@ export const MCP_TOOLS = [
   },
   {
     name: 'srt_rebuild',
-    description: 'Rebuild a valid SRT or WebVTT subtitle file from structured cues JSON while preserving timestamps.',
+    description: 'Use this tool after translating subtitle cues to rebuild a valid SRT or WebVTT file with all timestamps preserved.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -585,7 +585,7 @@ export const MCP_TOOLS = [
   },
   {
     name: 'placeholder_validate',
-    description: 'Validate that placeholders ({var}, {{var}}, %s, %d, $1), HTML tags, and URLs are preserved between source and translated text.',
+    description: 'Use this tool whenever validating translations to verify that placeholders ({var}, {{var}}, %s, %d, $1), HTML tags, and URLs are preserved between source and translated text.',
     inputSchema: {
       type: 'object',
       properties: {

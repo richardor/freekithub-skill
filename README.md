@@ -53,3 +53,4 @@ node freekithub-skill/mcp/server.mjs
 
 - Skill file: [`SKILL.md`](./SKILL.md) (also served live at `https://freekithub.com/skill.md`)
 - LLM index: `https://freekithub.com/llms.txt` and `https://freekithub.com/llms-full.txt`
+- Well-known MCP discovery: `https://freekithub.com/.well-known/mcp.json` (and [`server.json`](./server.json))

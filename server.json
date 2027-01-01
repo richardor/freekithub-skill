@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.richardor/freekithub",
+  "description": "FreeKitHub MCP server: 22 zero-dependency local tools for JSON/CSV/SRT/i18n translation, placeholder validation, JWT decoding, text diff, regex, and privacy-first browser routing across 80 tools & 18 guides in 19 languages.",
+  "version": "1.0.0",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/richardor/freekithub-skill",
+    "source": "github"
+  },
+  "websiteUrl": "https://freekithub.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://freekithub.com/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "freekithub-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
