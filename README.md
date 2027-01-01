@@ -7,7 +7,7 @@ Agent skill (`SKILL.md`) and zero-dependency local stdio MCP server for [FreeKit
 ## Why this exists
 
 - **100% browser-local processing**: Images, PDFs, text, JSON, colors, passwords, and screenshots stay on the user's device. The skill routes AI assistants to the exact localized browser tool page instead of uploading user files to a third-party server.
-- **18 languages supported**: `en`, `zh`, `es`, `fr`, `de`, `ja`, `ko`, `pt`, `ru`, `ar`, `it`, `nl`, `pl`, `tr`, `vi`, `th`, `id`, `hi`.
+- **18 languages supported**: `en`, `zh`, `es`, `fr`, `de`, `ja`, `ko`, `pt`, `ru`, `ar`, `it`, `nl`, `pl`, `tr`, `vi`, `th`, `sv`, `hi`.
 - **Local stdio MCP server**: `mcp/server.mjs` provides zero-dependency local tools for `json_format`, `base64_encode`, `base64_decode`, `sha256`, and `recommend_tool`. Requires Node.js 18+.
 
 ## Install the Skill
