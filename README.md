@@ -1,5 +1,7 @@
 # FreeKitHub Skill & MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-richardor-freekithub-skill-ded60628/badge.svg)](https://www.tensorblock.co/mcp/servers/github-richardor-freekithub-skill-ded60628)
+
 Official agent skill and Model Context Protocol (MCP) server for [FreeKitHub](https://freekithub.com) — **80 free, privacy-first browser tools** across **11 categories** and **18 step-by-step guides**, localized in **19 languages** (`en, zh, es, fr, de, ja, ko, pt, ru, ar, hi, it, nl, sv, tr, pl, th, vi, id`).
 
 - **Privacy-first**: Image, PDF, text, data, color, math, and screen tools run locally in your browser. User files are never uploaded.
